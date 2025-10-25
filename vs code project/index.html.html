@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logical Network Architecture</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Company Network Architecture</h1>
+            <p class="subtitle">LAN with Star Topology - Secure and Scalable Design</p>
+        </header>
+        
+        <div class="content-wrapper">
+            <section class="network-section">
+                <h2>Network Diagram</h2>
+                <div class="network-container" id="networkDiagram">
+                 
+                </div>
+                
+                <div class="node-info" id="nodeInfo">
+                    <h3 id="nodeTitle">Node Information</h3>
+                    <p id="nodeDescription">Click on any network device to see details here.</p>
+                </div>
+                
+                <div class="animation-controls">
+                    <h3>Animation Options</h3>
+                    <div class="animation-option">
+                        <input type="radio" id="internetFlow" name="animationType" value="internet" checked>
+                        <label for="internetFlow">Internet Request Flow (PC → Router → Internet)</label>
+                    </div>
+                    <div class="animation-option">
+                        <input type="radio" id="serverFlow" name="animationType" value="server">
+                        <label for="serverFlow">Server Access Flow (PC → Server)</label>
+                    </div>
+                    <div class="animation-option">
+                        <input type="radio" id="pcToPcFlow" name="animationType" value="pcToPc">
+                        <label for="pcToPcFlow">PC to PC Communication</label>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="animateBtn">
+                        <i class="fas fa-play-circle"></i> Start Animation
+                    </button>
+                    <button id="resetBtn" class="secondary">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </section>
+            
+            <section class="description-section">
+                <h2>Network Architecture Description</h2>
+                
+                <div class="info-box">
+                    <h3>Network Category: Local Area Network (LAN)</h3>
+                    <p>This network is designed as a Local Area Network (LAN), connecting devices within a single office location. LANs provide high-speed connectivity and are ideal for businesses with centralized operations.</p>
+                </div>
+                
+                <div class="info-box">
+                    <h3>Network Topology: Star Topology</h3>
+                    <p>The network uses a star topology where all devices connect to a central network switch. This design offers excellent reliability, easy troubleshooting, and simple expansion capabilities.</p>
+                </div>
+                
+                <div class="details">
+                    <p>The network architecture includes these key components:</p>
+                    <ul>
+                        <li><strong>Main Server:</strong> Hosts company applications and stores centralized data</li>
+                        <li><strong>Router:</strong> Connects the internal network to the internet and manages traffic</li>
+                        <li><strong>Firewall:</strong> Provides security by monitoring and filtering network traffic</li>
+                        <li><strong>Network Switch:</strong> Central connection point that enables communication between devices</li>
+                        <li><strong>Workstations:</strong> Employee computers for daily business operations</li>
+                    </ul>
+                    
+                    <p>This architecture ensures reliable connectivity, efficient data transfer, and secure access to resources. The star topology with a central switch allows for easy management and troubleshooting while providing a scalable foundation for future expansion. The inclusion of a firewall adds a crucial security layer to protect sensitive company data from external threats. This design supports typical business operations with room for growth as the company expands.</p>
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p>Franz Daniel G. Sarraga
+                </p>
+                <p>BT102
+                10/25/2025
+            </p>
+        </footer>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
